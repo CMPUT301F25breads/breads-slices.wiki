@@ -9,7 +9,7 @@
 | Handle communication from the application to the database | — |
 | Provide uniform interface for all data accesses | — |
 
----
+
 
 ### Authenticator
 
@@ -17,7 +17,7 @@
 |------------------|---------------|
 | Handle authentication of different roles | DBConnector |
 
----
+
 
 ### Entrant
 
@@ -30,7 +30,7 @@
 | Manage and update personal profile | Profile |
 | Interact with event organizers | Organizer |
 
----
+
 
 ### Organizer
 
@@ -43,7 +43,7 @@
 | Send notifications | Notifier |
 | Authenticate as organizer | Authenticator |
 
----
+
 
 ### Administrator
 
@@ -53,7 +53,7 @@
 | Browse events, profiles, and uploaded content | Event, Profile |
 | Review organizer notification logs | Notifier |
 
----
+
 
 ### Event
 
@@ -65,7 +65,7 @@
 | Integrate with lottery draws | Lottery |
 | Display event information (including posters, QR codes) | Organizer |
 
----
+
 
 ### Notifier
 
@@ -75,7 +75,7 @@
 | Manage notification preferences and types | Entrant |
 | Log and track all notification activities | Administrator |
 
----
+
 
 ### Profile
 
@@ -85,7 +85,7 @@
 | Allow updates and deletions of user data | Entrant |
 | Display registration and history info | Entrant |
 
----
+
 
 ### Lottery
 
@@ -95,7 +95,7 @@
 | Manage waiting list replacements | Entrant |
 | Notify winners and losers | Notifier |
 
----
+
 
 ### Anticipated Other Classes
 
