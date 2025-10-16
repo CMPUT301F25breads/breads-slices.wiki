@@ -75,6 +75,12 @@
 | Manage notification preferences and types | Entrant |
 | Log and track all notification activities | Administrator |
 
+### Notification
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represents a specific notification | Notifier |
+| Stores notificaiton details | LogEntry |
+
 
 
 ### Profile
