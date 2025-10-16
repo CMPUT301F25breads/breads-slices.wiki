@@ -96,6 +96,29 @@
 | Notify winners and losers | Notifier |
 
 
+### Waitlist
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| -                | -             |
+
+### EventEntry
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Relate a entrant and their information to a specific event | Event |
+
+### Log
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| -                | -             |
+
+### LogEntry
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| -                | -             |
+
+
+
 
 ### Anticipated Other Classes
 
