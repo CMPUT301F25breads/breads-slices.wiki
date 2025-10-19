@@ -123,7 +123,20 @@
 |------------------|---------------|
 | -                | -             |
 
+### QRCodeScanner
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Read QR codes and relate to an event                | Camera             |
 
+### QRCodeMaker
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Turn event info into a QR code                | -             |
+
+### GeoLocation
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Obtain the entrant's location                | -             |
 
 
 ### Anticipated Other Classes
