@@ -6,18 +6,24 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Handle communication from the application to the database | — |
-| Provide uniform interface for all data accesses | — |
+| Handle communication from the application to the database | Entrant |
+| Provide uniform interface for all data accesses | Authenticator |
+|  | Organizer |
+|  | Administrator |
+|  | Event |
+|  | Profile |
 
-
+---
 
 ### Authenticator
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Handle authentication of different roles | DBConnector |
+|  | Entrant |
+|  | Organizer |
 
-
+---
 
 ### Entrant
 
@@ -29,8 +35,10 @@
 | Manage notification preferences | Notifier |
 | Manage and update personal profile | Profile |
 | Interact with event organizers | Organizer |
+| Participate in lotteries and waitlists | Lottery |
+|  | Waitlist |
 
-
+---
 
 ### Organizer
 
@@ -43,17 +51,19 @@
 | Send notifications | Notifier |
 | Authenticate as organizer | Authenticator |
 
-
+---
 
 ### Administrator
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Remove events, profiles, images, and organizers | DBConnector |
-| Browse events, profiles, and uploaded content | Event, Profile |
+| Browse events, profiles, and uploaded content | Event |
+|  | Profile |
 | Review organizer notification logs | Notifier |
+|  | Log |
 
-
+---
 
 ### Event
 
@@ -63,25 +73,33 @@
 | Handle registration period and participation limits | Organizer |
 | Maintain waiting list and entrant records | Entrant |
 | Integrate with lottery draws | Lottery |
-| Display event information (including posters, QR codes) | Organizer |
+| Display event information (including posters, QR codes) | QRCodeMaker |
+|  | QRCodeScanner |
+|  | Waitlist |
 
-
+---
 
 ### Notifier
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Send event and lottery notifications to users | Entrant, Organizer |
-| Manage notification preferences and types | Entrant |
+| Send event and lottery notifications to users | Entrant |
+| Manage notification preferences and types | Organizer |
 | Log and track all notification activities | Administrator |
+|  | Lottery |
+|  | Log |
+|  | Notification |
+
+---
 
 ### Notification
+
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Represents a specific notification | Notifier |
-| Stores notificaiton details | LogEntry |
+| Stores notification details | LogEntry |
 
-
+---
 
 ### Profile
 
@@ -89,58 +107,11 @@
 |------------------|---------------|
 | Store and manage personal details | DBConnector |
 | Allow updates and deletions of user data | Entrant |
-| Display registration and history info | Entrant |
+| Display registration and history info | Administrator |
 
-
+---
 
 ### Lottery
 
 | Responsibilities | Collaborators |
-|------------------|---------------|
-| Conduct event lotteries and select winners | Organizer |
-| Manage waiting list replacements | Entrant |
-| Notify winners and losers | Notifier |
-
-
-### Waitlist
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| -                | -             |
-
-### EventEntry
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Relate a entrant and their information to a specific event | Event |
-
-### Log
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| -                | -             |
-
-### LogEntry
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| -                | -             |
-
-### QRCodeScanner
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Read QR codes and relate to an event                | Camera             |
-
-### QRCodeMaker
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Turn event info into a QR code                | -             |
-
-### GeoLocation
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Obtain the entrant's location                | -             |
-
-
-### Anticipated Other Classes
-
-- **UIController** – Manages activity transitions and user interface flow  
-- **MapHandler** – Handles map display and geolocation functions  
-- **QRScanner** – Scans and decodes event QR codes
+|------------------|-
