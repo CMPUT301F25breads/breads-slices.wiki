@@ -40,6 +40,8 @@
 | Accept or decline an invitation | Invitation |
 |  | GeoLocation |
 |  | Waitlist |
+|  | EventList |
+|  | EventEntry |
 
 ---
 
@@ -58,6 +60,8 @@
 |  | Administrator |
 |  | Log |
 |  | Profile |
+|  | EventList |
+|  | InvitationHandler |
 
 
 ---
@@ -74,6 +78,8 @@
 |  | Organizer |
 |  | Media |
 |  | Authenticator |
+|  | EventList |
+|  | InvitationHandler |
  
 
 ---
@@ -137,14 +143,14 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Handles responses to invitation notifications | Notifier |
-| Notify organizers of responses | Entrant |
+| Notify organizers of responses |  |
 | Log outcomes | Log |
 |  | Organizer |
 |  | Administrator |
 
 ---
 
-### Invitiation
+### Invitation
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Represents a single invitation | Entrant |
@@ -193,6 +199,7 @@
 |------------------|---------------|
 | Relate an entrant and their information to a specific event | Event |
 |  | Entrant |
+|  | Organizer |
 
 ---
 
@@ -226,7 +233,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Provide access to filterable list of log entries | Administrator |
+| Provide access to a filterable list of log entries | Administrator |
 |  | Log |
 |  | LogEntry |
 
@@ -265,5 +272,5 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Stores a media item such as a image | Organizer |
+| Stores a media item such as an image | Organizer |
 |  | Administrator |
