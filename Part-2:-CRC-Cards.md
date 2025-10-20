@@ -55,6 +55,7 @@
 | Cancel entrants that did not sign up | Geolocation |
 |  | Administrator |
 |  | Log |
+|  | Profile |
 
 
 ---
@@ -113,7 +114,8 @@
 | Manage notification preferences and types | Organizer |
 | Log and track all notification activities | Administrator |
 | Sent notifiations to specific targets | Log |
-
+|  | InvitationHandler |
+|  | Lottery |
 |  | Notification |
 
 ---
@@ -123,7 +125,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Represents a specific notification | Notifier |
-| Stores notification details | LogEntry |
+| Stores notification details | Log |
 
 ---
 
@@ -132,8 +134,8 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Handles responses to invitation notifications | Notifier |
-|  | Entrant |
-|  | Log |
+| Notify organizers of responses | Entrant |
+| Log outcomes | Log |
 |  | Organizer |
 |  | Administrator |
 
@@ -143,7 +145,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Represents a single invitation | Entrant |
-|  | Log |
+| Be loggable | Log |
 |  | InvitationHandler |
 |  | Organizer |
 |  | Administrator |
@@ -157,6 +159,7 @@
 | Store and manage personal details | DBConnector |
 | Allow updates and deletions of user data | Entrant |
 | Display registration and history info | Administrator |
+|  | Organizer |
 
 ---
 
@@ -168,7 +171,7 @@
 | Manage waiting list replacements | Entrant |
 | Notify winners and losers | Notifier |
 | Explain how lottery works | Waitlist |
-
+|  | Event |
 ---
 
 ### Waitlist
@@ -199,6 +202,10 @@
 |  | LogEntry |
 |  | Organizer |
 |  | Event |
+|  | Invitation |
+|  | InvitiationHandler | 
+|  | Notification|
+|  | LogReport |
 
 ---
 
@@ -207,7 +214,8 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Store details of individual logged events | Log |
-|  | Notification |
+|  | LogReport |
+
 
 ---
 
@@ -216,6 +224,8 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Provide access to filterable list of log entries | Administrator |
+|  | Log |
+|  | LogEntry |
 
 
 ---
