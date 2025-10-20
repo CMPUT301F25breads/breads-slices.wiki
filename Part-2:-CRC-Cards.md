@@ -114,4 +114,73 @@
 ### Lottery
 
 | Responsibilities | Collaborators |
-|------------------|-
+|------------------|---------------|
+| Conduct event lotteries and select winners | Organizer |
+| Manage waiting list replacements | Entrant |
+| Notify winners and losers | Notifier |
+|  | Waitlist |
+
+---
+
+### Waitlist
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Manage entrants waiting for event openings | Entrant |
+|  | Event |
+|  | Lottery |
+
+---
+
+### EventEntry
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Relate an entrant and their information to a specific event | Event |
+|  | Entrant |
+
+---
+
+### Log
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Record and manage system activities | Administrator |
+|  | Notifier |
+|  | LogEntry |
+
+---
+
+### LogEntry
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store details of individual logged events | Log |
+|  | Notification |
+
+---
+
+### QRCodeScanner
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Read QR codes and relate to an event | Event |
+|  | QRCodeMaker |
+|  | Camera |
+
+---
+
+### QRCodeMaker
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Turn event info into a QR code | Event |
+|  | QRCodeScanner |
+
+---
+
+### GeoLocation
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Obtain the entrant's location | Entrant |
