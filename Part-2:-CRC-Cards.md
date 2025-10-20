@@ -58,7 +58,7 @@
 | Set geolocation control for event | Waitlist |
 | Cancel entrants that did not sign up | Geolocation |
 | View geolocation for entry | Administrator |
-|  | Log |
+| Set max capacity for waitlist | Log |
 |  | Profile |
 |  | EventList |
 |  | InvitationHandler |
@@ -190,7 +190,8 @@
 | Manage entrants waiting for event openings | Entrant |
 | Track number of entrants in list | Event |
 | Track entrants geolocation | Lottery |
-|  | Geolocation |
+| Verify entrant geolocation requirement | Geolocation |
+| Cap number of entrants that may join waiting list | Organizer |
 
 ---
 
