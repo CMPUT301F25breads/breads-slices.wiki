@@ -67,9 +67,9 @@
 |------------------|---------------|
 | Remove events, profiles, images, and organizers | DBConnector |
 | Browse events, profiles, and uploaded content | Event |
-|  | Profile |
-| Review organizer notification logs | Notifier |
-| Access and manage log reports | Log |
+| Review organizer notification logs | Profile |
+| Access and manage log reports | Notifier |
+|  | Log |
 |  | Organizer |
 |  | Media |
 |  | Authenticator |
