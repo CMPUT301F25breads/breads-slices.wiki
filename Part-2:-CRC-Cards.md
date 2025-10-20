@@ -37,6 +37,7 @@
 | Interact with event organizers | Organizer |
 | Participate in lotteries and waitlists | Lottery |
 |  | Waitlist |
+|  | GeoLocation |
 
 ---
 
@@ -51,7 +52,9 @@
 | Send notifications | Notifier |
 | Authenticate as organizer | Authenticator |
 | Set geolocation control for event | Waitlist |
-| Cancel entrants that did not sign up |
+| Cancel entrants that did not sign up | Geolocation |
+|  | Administrator |
+|  | Log |
 
 
 ---
@@ -64,7 +67,10 @@
 | Browse events, profiles, and uploaded content | Event |
 |  | Profile |
 | Review organizer notification logs | Notifier |
-|  | Log |
+| Access and manage log reports | Log |
+|  | Organizer |
+|  | Media |
+ 
 
 ---
 
@@ -79,7 +85,10 @@
 | Display event information (including posters, QR codes) | QRCodeMaker |
 | Allow joining directly from detail page | QRCodeScanner |
 | Provide mechanism to upload media  | Waitlist |
-| Output final list of entrants | |
+| Output final list of entrants | Log |
+|  | EventEntry |
+|  | EventList |
+
 
 
 
@@ -103,8 +112,8 @@
 | Send event and lottery notifications to users | Entrant |
 | Manage notification preferences and types | Organizer |
 | Log and track all notification activities | Administrator |
-| Allow for response to notificiations like event entry status | Lottery |
 | Sent notifiations to specific targets | Log |
+
 |  | Notification |
 
 ---
