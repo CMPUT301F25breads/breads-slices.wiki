@@ -88,7 +88,7 @@
 | Display event information (including posters, QR codes) | QRCodeMaker |
 | Allow joining directly from detail page | QRCodeScanner |
 | Provide mechanism to upload media  | Waitlist |
-| Output final list of entrants | Log |
+| Output final list of entrants (CSV) | Log |
 |  | EventEntry |
 |  | EventList |
 
