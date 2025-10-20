@@ -22,6 +22,7 @@
 | Handle authentication of different roles | DBConnector |
 | Device based authentication for some roles | Entrant |
 |  | Organizer |
+|  | Administrator |
 
 ---
 
@@ -71,6 +72,7 @@
 | Access and manage log reports | Log |
 |  | Organizer |
 |  | Media |
+|  | Authenticator |
  
 
 ---
