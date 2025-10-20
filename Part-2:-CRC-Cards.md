@@ -50,7 +50,8 @@
 | Export entrant lists | DBConnector |
 | Send notifications | Notifier |
 | Authenticate as organizer | Authenticator |
-| Set geolocation control for event |  |
+| Set geolocation control for event | Waitlist |
+| Cancel entrants that did not sign up |
 
 
 ---
@@ -78,6 +79,8 @@
 | Display event information (including posters, QR codes) | QRCodeMaker |
 | Allow joining directly from detail page | QRCodeScanner |
 | Provide mechanism to upload media  | Waitlist |
+| Output final list of entrants | |
+
 
 
 ---
@@ -101,7 +104,7 @@
 | Manage notification preferences and types | Organizer |
 | Log and track all notification activities | Administrator |
 | Allow for response to notificiations like event entry status | Lottery |
-|  | Log |
+| Sent notifiations to specific targets | Log |
 |  | Notification |
 
 ---
@@ -112,6 +115,29 @@
 |------------------|---------------|
 | Represents a specific notification | Notifier |
 | Stores notification details | LogEntry |
+
+---
+
+### InvitationHandler
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Handles responses to invitation notifications | Notifier |
+|  | Entrant |
+|  | Log |
+|  | Organizer |
+|  | Administrator |
+
+---
+
+### Invitiation
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represents a single invitation | Entrant |
+|  | Log |
+|  | InvitationHandler |
+|  | Organizer |
+|  | Administrator |
 
 ---
 
@@ -160,9 +186,10 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Record and manage system activities | Administrator |
-|  | Notifier |
+| Record event enrollment activities | Notifier |
 |  | LogEntry |
-|  |
+|  | Organizer |
+|  | Event |
 
 ---
 
@@ -172,6 +199,15 @@
 |------------------|---------------|
 | Store details of individual logged events | Log |
 |  | Notification |
+
+---
+
+### LogReport
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Provide access to filterable list of log entries | Administrator |
+
 
 ---
 
@@ -200,3 +236,12 @@
 |------------------|---------------|
 | Obtain the entrant's location | Entrant |
 | Provide location info to organizers | Organizer |
+
+---
+
+### Media
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Stores a media item such as a image | Organizer |
+|  | Administrator |
