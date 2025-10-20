@@ -3,7 +3,7 @@
 ---
 
 ### Admin Storyboard description
-<img width="848" height="775" alt="Storyboard Screen Descriptions - Admin" src="https://github.com/user-attachments/assets/b7f7a06f-844b-4e6e-b2ca-a2653ed78ac3" />
+<img width="100%" height="100%" alt="Storyboard Screen Descriptions - Admin" src="https://github.com/user-attachments/assets/b7f7a06f-844b-4e6e-b2ca-a2653ed78ac3" />
 ---
 <img width="3933" height="3612" alt="Storyboard - User side" src="https://github.com/user-attachments/assets/67bb8b17-987e-4c29-ae66-91853e691bbf" />
 ---
