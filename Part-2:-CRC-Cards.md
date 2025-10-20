@@ -37,8 +37,9 @@
 | Manage and update personal profile | Profile |
 | Interact with event organizers | Organizer |
 | Participate in lotteries and waitlists | Lottery |
-|  | Waitlist |
+| Accept or decline an invitation | Invitation |
 |  | GeoLocation |
+|  | Waitlist |
 
 ---
 
