@@ -8,7 +8,7 @@
 |------------------|---------------|
 | Handle communication from the application to the database | Entrant |
 | Provide uniform interface for all data accesses | Authenticator |
-|  | Organizer |
+| Add, remove, and modify stored data | Organizer |
 |  | Administrator |
 |  | Event |
 |  | Profile |
