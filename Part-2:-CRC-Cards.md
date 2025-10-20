@@ -57,7 +57,7 @@
 | Authenticate as organizer | Authenticator |
 | Set geolocation control for event | Waitlist |
 | Cancel entrants that did not sign up | Geolocation |
-|  | Administrator |
+| View geolocation for entry | Administrator |
 |  | Log |
 |  | Profile |
 |  | EventList |
@@ -189,7 +189,8 @@
 |------------------|---------------|
 | Manage entrants waiting for event openings | Entrant |
 | Track number of entrants in list | Event |
-|  | Lottery |
+| Track entrants geolocation | Lottery |
+|  | Geolocation |
 
 ---
 
@@ -265,6 +266,7 @@
 |------------------|---------------|
 | Obtain the entrant's location | Entrant |
 | Provide location info to organizers | Organizer |
+|  | Waitlist |
 
 ---
 
