@@ -49,7 +49,7 @@
 | Create and update events | Event |
 | Set lottery and participation parameters | Lottery |
 | View and manage event entrants | Entrant |
-| Export entrant lists | DBConnector |
+| View entrant lists | DBConnector |
 | Send notifications | Notifier |
 | Authenticate as organizer | Authenticator |
 | Set geolocation control for event | Waitlist |
