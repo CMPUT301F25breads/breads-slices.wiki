@@ -20,7 +20,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Handle authentication of different roles | DBConnector |
-|  | Entrant |
+| Device based authentication for some roles | Entrant |
 |  | Organizer |
 
 ---
@@ -50,6 +50,8 @@
 | Export entrant lists | DBConnector |
 | Send notifications | Notifier |
 | Authenticate as organizer | Authenticator |
+| Set geolocation control for event |  |
+
 
 ---
 
@@ -74,8 +76,20 @@
 | Maintain waiting list and entrant records | Entrant |
 | Integrate with lottery draws | Lottery |
 | Display event information (including posters, QR codes) | QRCodeMaker |
-|  | QRCodeScanner |
-|  | Waitlist |
+| Allow joining directly from detail page | QRCodeScanner |
+| Provide mechanism to upload media  | Waitlist |
+
+
+---
+
+### EventList
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represent filtered list of events | Event |
+| Customizable filter | Entrant |
+| | Organizer |
+| | Administrator |
 
 ---
 
@@ -86,7 +100,7 @@
 | Send event and lottery notifications to users | Entrant |
 | Manage notification preferences and types | Organizer |
 | Log and track all notification activities | Administrator |
-|  | Lottery |
+| Allow for response to notificiations like event entry status | Lottery |
 |  | Log |
 |  | Notification |
 
@@ -118,7 +132,7 @@
 | Conduct event lotteries and select winners | Organizer |
 | Manage waiting list replacements | Entrant |
 | Notify winners and losers | Notifier |
-|  | Waitlist |
+| Explain how lottery works | Waitlist |
 
 ---
 
@@ -127,7 +141,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Manage entrants waiting for event openings | Entrant |
-|  | Event |
+| Track number of entrants in list | Event |
 |  | Lottery |
 
 ---
@@ -148,6 +162,7 @@
 | Record and manage system activities | Administrator |
 |  | Notifier |
 |  | LogEntry |
+|  |
 
 ---
 
@@ -184,3 +199,4 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Obtain the entrant's location | Entrant |
+| Provide location info to organizers | Organizer |
