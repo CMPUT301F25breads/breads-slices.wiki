@@ -21,3 +21,15 @@
 ### User Storyboard description
 
 <img width="100%" height="100%" alt="Storyboard Screen Descriptions - User" src="https://github.com/user-attachments/assets/8faf20a6-5a7a-4049-a6ce-ad72a6f3d38c" />
+
+---
+
+### Organizer Storyboard
+
+<img width="5485" height="5470" alt="Storyboard - Organizer side" src="https://github.com/user-attachments/assets/8d3d9a70-a818-4f55-87c6-61148dfb03e7" />
+
+---
+
+### Organizer Storyboard desc
+<img width="2776" height="4357" alt="Storyboard Screen Descriptions - Organizer" src="https://github.com/user-attachments/assets/aa101542-9673-4681-a93a-8134121191d1" />
+ription
