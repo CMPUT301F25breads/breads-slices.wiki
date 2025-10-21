@@ -30,6 +30,6 @@
 
 ---
 
-### Organizer Storyboard desc
+### Organizer Storyboard description
 <img width="100%" height="100%" alt="Storyboard Screen Descriptions - Organizer" src="https://github.com/user-attachments/assets/aa101542-9673-4681-a93a-8134121191d1" />
-ription
+
