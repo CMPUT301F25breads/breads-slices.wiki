@@ -1,10 +1,10 @@
 # Meeting Minutes 1: October 8, 2025
 
----
+
 
 ## Attendance
 
----
+
 
 - [x] Ryan
 - [x] Brad
@@ -18,7 +18,7 @@
 
 ## Notes
 
----
+
 
 * Divided tasks for Project Part 2
   * Ryan and Sasieni were tasked with database setup and the admin storyboards.
@@ -26,11 +26,11 @@
   * Juliana and Saahil were tasked with the organizer space storyboards.
 * Discussed CRC cards and Project Backlog
 
----
+
 
 ## Questions
 
----
+
 
 * Double-check check format of the project backlog with TA
   * Format was incorrect, needed to use the project tab
