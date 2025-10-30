@@ -74,6 +74,7 @@ Saahil stuff done
 * Set controls for modifying event date and registration date - Ryan
 * Complete organizer view and navigation - Juliana
 * Complete user view and navigation - Raj, Brad, Harry
+* Invitation callback - Ryan
 ### User Stores Planned
 
 
