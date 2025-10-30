@@ -53,27 +53,27 @@ Saahil stuff done
 
 ## Planning
 
-US 01.04.01 - Notification for event lottery success - Raj, Brad, Harry
-US 01.04.02 - Notification for event lottery fail- Raj, Brad, Harry
-US 01.05.02 - Accept invitation for event- Raj, Brad, Harry
-US 01.05.03 - Decline invitation for event- Raj, Brad, Harry
-US 02.01.04 - Set registration period - Juliana
-US 02.05.01 - Send notification to chosen entrants - Saahil
-US 02.07.01 - Send notification to all entrants on the waitlist - Saahil
-US 02.07.02 - Send notification to all entrants in the event - Saahil
-US 03.02.01 - Remove profiles - Sini
-US 03.03.01 - Remove images - Sini
-US 03.04.01 - Browse events - Sini
-Event list db method - Ryan
-Image storage in database - Ryan 
-Separate controller from models if possible - Ryan
-Database connection to Eventlist stuff - Ryan
-Add iteration to user stories using a roadmap - Ryan
-Database methods for admin stuff - Ryan
-Start on notification and invitation model classes - Ryan
-Set controls for modifying event date and registration date - Ryan
-Complete organizer view and navigation - Juliana
-Complete user view and navigation - Raj, Brad, Harry
+* US 01.04.01 - Notification for event lottery success - Raj, Brad, Harry
+* US 01.04.02 - Notification for event lottery fail- Raj, Brad, Harry
+* US 01.05.02 - Accept invitation for event- Raj, Brad, Harry
+* US 01.05.03 - Decline invitation for event- Raj, Brad, Harry
+* US 02.01.04 - Set registration period - Juliana
+* US 02.05.01 - Send notification to chosen entrants - Saahil
+* US 02.07.01 - Send notification to all entrants on the waitlist - Saahil
+* US 02.07.02 - Send notification to all entrants in the event - Saahil
+* US 03.02.01 - Remove profiles - Sini
+* US 03.03.01 - Remove images - Sini
+* US 03.04.01 - Browse events - Sini
+* Event list db method - Ryan
+* Image storage in database - Ryan 
+* Separate controller from models if possible - Ryan
+* Database connection to Eventlist stuff - Ryan
+* Add iteration to user stories using a roadmap - Ryan
+* Database methods for admin stuff - Ryan
+* Start on notification and invitation model classes - Ryan
+* Set controls for modifying event date and registration date - Ryan
+* Complete organizer view and navigation - Juliana
+* Complete user view and navigation - Raj, Brad, Harry
 ### User Stores Planned
 
 
