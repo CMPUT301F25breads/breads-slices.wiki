@@ -9,11 +9,67 @@
 * Harry: US 01.02.02 Provide functionality for the user to update their personal data
 * Juliana: US 02.01.01 Create view and functionality for creating an event
 * Juliana: Prototype organizer screen
-* Sahill: US 02.02.01 Prototype view for seeing the list of entrants that joined a particular event
+* Saahil: US 02.02.01 Prototype view for seeing the list of entrants that joined a particular event
 * Sini: US 03.01.01 Create view and functionality for removing events
 * Sini: US 03.04.01 Create view and functionality for browsing events
 * Sini: Prototype administrator screen
 * Ryan: Prototype objects for testing
 * Ryan: Complete database connections
 * Ryan: Update task assignment
+
+## Sprint Retrospective
+
+### What went well?
+
+### What could be improved?
+
+## Sprint Review
+
+---
+
+### Work completed
+
+* Organizer view done
+* US 03.01.01 view
+* US 03.04.01 view
+Some work on user space stuff
+Saahil stuff done
+
+
+### Work not completed
+
+* Organizer view nav completion
+* User space stuff not totally done -  needs to be pushed
+
+
+
+
+### Current system state
+
+
+# Sprint 2: Oct 29 - Nov 5
+
+---
+
+## Planning
+
+US 01.04.01 - Notification for event lottery success 
+US 01.04.02 - Notification for event lottery fail
+US 01.05.02 - Accept invitation for event
+US 01.05.03 - Decline invitation for event
+US 02.01.04 - Set registration period
+US 02.05.01 - Send notification to chosen entrants
+US 02.07.01 - Send notification to all entrants on the waitlist
+US 02.07.02 - Send notification to all entrants in the event
+US 03.02.01 - Remove profiles
+US 03.03.01 - Remove images
+US 03.04.01 - Browse events
+Event list db method - Ryan
+Image storage in database - Ryan 
+Separate controller from models if possible - Ryan
+Database connection to Eventlist stuff - Ryan
+Add iteration to user stories using a roadmap - Ryan
+Database methods for admin stuff - Ryan
+### User Stores Planned
+
 
