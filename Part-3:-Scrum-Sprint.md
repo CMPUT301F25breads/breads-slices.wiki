@@ -75,6 +75,63 @@ Saahil stuff done
 * Complete organizer view and navigation - Juliana
 * Complete user view and navigation - Raj, Brad, Harry
 * Invitation callback - Ryan
-### User Stores Planned
 
+## Sprint Retrospective
+
+### What went well?
+
+* Massive progress on code base
+* UI is almost done
+
+### What could be improved?
+
+* Some difficulty with merges, needed to reconsider how we deal with branches
+
+## Sprint Review
+
+---
+
+### Work completed
+
+* All assigned use cases except for those in not completed
+
+
+### Work not completed
+
+* Use cases pertaining to images
+
+### Current system state
+
+* Functional and testable
+
+
+# Sprint 2: Nov 5 - Nov 12
+
+---
+
+## Planning
+
+* Complete organizer space UI and tests - Juliana and Saahil
+* Complete user space UI and tests - Raj, Harry, and Brad
+* Complete admin space UI and tests - Sini
+* UML and model tests - Ryan
+
+
+## Sprint Retrospective
+
+### What went well?
+
+### What could be improved?
+
+## Sprint Review
+
+---
+
+### Work completed
+
+
+### Work not completed
+
+
+### Current system state
 
