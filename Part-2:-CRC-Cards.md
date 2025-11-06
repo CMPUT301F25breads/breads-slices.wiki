@@ -240,3 +240,35 @@
 |------------------|---------------|
 | Stores a media item such as an image | Organizer |
 |  | Administrator |
+
+---
+
+
+### Invitation
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store details of individual invitation | Logger |
+| Record what event invitation is for | Event |
+| Record who invitation is for | Entrant |
+| Record who invitation is from | DBConnector |
+| Record if invitation has been accepted |  |
+
+
+---
+
+### InvitationLogEntry
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store details of individual logged invitations| Logger |
+|  | LogReport |
+
+---
+
+### NotificationLogEntry
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store details of individual logged notification| Logger |
+|  | LogReport |
