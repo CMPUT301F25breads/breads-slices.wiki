@@ -273,4 +273,15 @@
 | Store details of individual logged notification| Logger |
 |  | LogReport |
 
+---
+
+### NotificationService
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Service class for interacting with notification manager | NotificationManager |
+|  | Event |
+
+---
+
 
