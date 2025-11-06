@@ -12,9 +12,9 @@
 | Add, remove, and modify stored data | Invitation |
 |  | Administrator |
 |  | Event |
-|  | Log |
-|  | NotificationManager |
 |  | Logger |
+|  | NotificationManager |
+|  | |
 |  |  |
 
 
@@ -50,7 +50,7 @@
 | Set geolocation control for event | Waitlist |
 | Cancel entrants that did not sign up | Geolocation |
 | View geolocation for entry | Administrator |
-| Set max capacity for waitlist | Log |
+| Set max capacity for waitlist | Logger |
 |  | Profile |
 |  | EventList |
 |  | InvitationHandler |
@@ -66,7 +66,7 @@
 | Browse events, profiles, and uploaded content | Event |
 | Review organizer notification logs | Profile |
 | Access and manage log reports | Notifier |
-|  | Log |
+|  | Logger |
 |  | Organizer |
 |  | Media |
 |  | Authenticator |
@@ -87,7 +87,7 @@
 | Display event information (including posters, QR codes) | QRCodeMaker |
 | Allow joining directly from detail page | QRCodeScanner |
 | Provide mechanism to upload media  | Waitlist |
-| Output final list of entrants (CSV) | Log |
+| Output final list of entrants (CSV) | Logger |
 |  | |
 |  | |
 
@@ -164,7 +164,7 @@
 
 ---
 
-### Log
+### Logger
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -184,7 +184,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store details of individual logged events | Log |
+| Store details of individual logged events | Logger |
 |  | LogReport |
 
 
@@ -196,7 +196,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Provide access to a filterable list of log entries | Administrator |
-|  | Log |
+|  | Logger |
 |  | LogEntry |
 
 
@@ -272,3 +272,5 @@
 |------------------|---------------|
 | Store details of individual logged notification| Logger |
 |  | LogReport |
+
+
