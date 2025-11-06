@@ -8,22 +8,15 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Handle communication from the application to the database | Entrant |
-| Provide uniform interface for all data accesses | Authenticator |
-| Add, remove, and modify stored data | Organizer |
+| Provide uniform interface for all data accesses | Notification |
+| Add, remove, and modify stored data | Invitation |
 |  | Administrator |
 |  | Event |
-|  | Profile |
+|  | Log |
+|  | NotificationManager |
+|  | Logger |
+|  |  |
 
----
-
-### Authenticator
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Handle authentication of different roles | DBConnector |
-| Device based authentication for some roles | Entrant |
-|  | Organizer |
-|  | Administrator |
 
 ---
 
@@ -31,22 +24,20 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Manage user info | Authenticator |
+| Manage user info | Waitlist  |
 | Join or leave events | Event |
 | Track event registration and selection history | DBConnector |
-| Manage notification preferences | Notifier |
+| Manage notification preferences | NotificationManager |
 | Manage and update personal profile | Profile |
-| Interact with event organizers | Organizer |
+| Interact with event organizers | Notification |
 | Participate in lotteries and waitlists | Lottery |
 | Accept or decline an invitation | Invitation |
-|  | GeoLocation |
-|  | Waitlist |
-|  | EventList |
-|  | EventEntry |
+|  | |
 
 ---
 
 ### Organizer
+* Does not exist at this time
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -97,26 +88,13 @@
 | Allow joining directly from detail page | QRCodeScanner |
 | Provide mechanism to upload media  | Waitlist |
 | Output final list of entrants (CSV) | Log |
-|  | EventEntry |
-|  | EventList |
-
-
+|  | |
+|  | |
 
 
 ---
 
-### EventList
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Represent filtered list of events | Event |
-| Customizable filter | Entrant |
-| | Organizer |
-| | Administrator |
-
----
-
-### Notifier
+### NotificationManager
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -139,17 +117,6 @@
 
 ---
 
-### InvitationHandler
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Handles responses to invitation notifications | Notifier |
-| Notify organizers of responses |  |
-| Log outcomes | Log |
-|  | Organizer |
-|  | Administrator |
-
----
 
 ### Invitation
 | Responsibilities | Collaborators |
@@ -163,6 +130,7 @@
 ---
 
 ### Profile
+* Does not exist at this time
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -180,7 +148,7 @@
 | Conduct event lotteries and select winners | Organizer |
 | Manage waiting list replacements | Entrant |
 | Notify winners and losers | Notifier |
-| Explain how lottery works | Waitlist |
+| Explain how the lottery works | Waitlist |
 |  | Event |
 ---
 
@@ -193,16 +161,6 @@
 | Track entrants geolocation | Lottery |
 | Verify entrant geolocation requirement | Geolocation |
 | Cap number of entrants that may join waiting list | Organizer |
-
----
-
-### EventEntry
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Relate an entrant and their information to a specific event | Event |
-|  | Entrant |
-|  | Organizer |
 
 ---
 
@@ -233,6 +191,7 @@
 ---
 
 ### LogReport
+* Does not exist at this time
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -244,6 +203,7 @@
 ---
 
 ### QRCodeScanner
+* Does not exist at this time
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -263,6 +223,7 @@
 ---
 
 ### GeoLocation
+* Does not exist at this time
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -273,6 +234,7 @@
 ---
 
 ### Media
+* Does not exist at this time
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
