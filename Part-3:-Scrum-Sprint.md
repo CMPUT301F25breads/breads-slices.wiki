@@ -98,14 +98,13 @@ Saahil stuff done
 
 ### Work not completed
 
-* Use cases pertaining to images
 
 ### Current system state
 
 * Functional and testable
 
 
-# Sprint 2: Nov 5 - Nov 12
+# Sprint 3: Nov 5 - Nov 12
 
 ---
 
@@ -134,4 +133,41 @@ Saahil stuff done
 
 
 ### Current system state
+
+
+# Sprint 5: Nov 19 - Nov 26
+
+---
+
+## Planning
+
+* US 01.01.04 - Filter events as entrant based on interests and availability
+* US 01.02.03 - As an entrant, I want to have a history of events I have registered for, whether I was selected or not.
+* US 01.02.04 - As an entrant, I want to delete my profile if I no longer wish to use the app.
+
+
+CRC and UML don't have any view class
+Complete UI tests
+
+
+## Sprint Retrospective
+
+### What went well?
+
+### What could be improved?
+
+## Sprint Review
+
+---
+
+### Work completed
+
+
+### Work not completed
+
+
+### Current system state
+
+
+
 
