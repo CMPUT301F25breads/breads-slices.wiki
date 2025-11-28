@@ -1,166 +1,52 @@
 # Object-Oriented Analysis (CRC Cards)
 * Updated Nov 6 2025
 
----
-
-### DBConnector
+## EntrantController
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Handle communication from the application to the database | Entrant |
-| Provide uniform interface for all data accesses | Notification |
-| Add, remove, and modify stored data | Invitation |
-|  | Administrator |
-|  | Event |
-|  | Logger |
+| Fetch entrants by ID or device ID | FirebaseFirestore |
+| Generate new entrant IDs | Entrant |
+| Create entrants and sub-entrants | Profile |
+| Write and update entrants in the database | EventController |
+| Update entrant and propagate changes to events | AsyncBatchExecutor |
+| Delete entrants and remove them from events and waitlists | Logger |
+| Re-enroll entrants after failed deletions | EntrantCallback |
+| Provide asynchronous results via callbacks | DBWriteCallback |
+| Clear all entrants (testing) | EntrantEventCallback |
 |  | NotificationManager |
-|  | |
-|  |  |
-
 
 ---
 
-### Entrant
+## EventController
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Manage user info | Waitlist  |
-| Join or leave events | Event |
-| Track event registration and selection history | DBConnector |
-| Manage notification preferences | NotificationManager |
-| Manage and update personal profile | Profile |
-| Interact with event organizers | Notification |
-| Participate in lotteries and waitlists | Lottery |
-| Accept or decline an invitation | Invitation |
-|  | |
+| Fetch events by ID, organizer, entrant, date, or search filters | FirebaseFirestore |
+| Create, write, update, and delete events | Event |
+| Generate new event IDs | EventInfo |
+| Manage entrants: add, remove, update event lists | Entrant |
+| Manage waitlists: add, remove, validate distance | Waitlist |
+| Handle geolocation checks | Location |
+| Notify entrants during operations | NotificationManager |
+| Run lotteries, assign winners/losers, and update event | AsyncBatchExecutor |
+| Verify deletion of events | Logger |
+| Provide asynchronous results via callbacks | EventCallback / EventListCallback / EntrantListCallback / EntrantEventCallback / DBWriteCallback |
+| Clear events for testing | Tasks |
+|  | NotificationService |
 
 ---
 
-### Organizer
-* Does not exist at this time
+## LocationManager
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Create and update events | Event |
-| Set lottery and participation parameters | Lottery |
-| View and manage event entrants | Entrant |
-| View entrant lists | DBConnector |
-| Send notifications | Notifier |
-| Authenticate as organizer | Authenticator |
-| Set geolocation control for event | Waitlist |
-| Cancel entrants that did not sign up | Geolocation |
-| View geolocation for entry | Administrator |
-| Set max capacity for waitlist | Logger |
-|  | Profile |
-|  | EventList |
-|  | InvitationHandler |
-
-
----
-
-### Administrator
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Remove events, profiles, images, and organizers | DBConnector |
-| Browse events, profiles, and uploaded content | Event |
-| Review organizer notification logs | Profile |
-| Access and manage log reports | Notifier |
-|  | Logger |
-|  | Organizer |
-|  | Media |
-|  | Authenticator |
-|  | EventList |
-|  | InvitationHandler |
- 
-
----
-
-### Event
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Store and manage event details | DBConnector |
-| Handle registration period and participation limits | Organizer |
-| Maintain waiting list and entrant records | Entrant |
-| Integrate with lottery draws | Lottery |
-| Display event information (including posters, QR codes) | QRCodeMaker |
-| Allow joining directly from detail page | QRCodeScanner |
-| Provide mechanism to upload media  | Waitlist |
-| Output final list of entrants (CSV) | Logger |
-|  | |
-|  | |
-
-
----
-
-### NotificationManager
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Send event and lottery notifications to users | Entrant |
-| Manage notification preferences and types | Organizer |
-| Log and track all notification activities | Administrator |
-| Sent notifiations to specific targets | Log |
-|  | InvitationHandler |
-|  | Lottery |
-|  | Notification |
-
----
-
-### Notification
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Represents a specific notification | Notifier |
-| Stores notification details | Log |
-
----
-
-
-### Invitation
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Represents a single invitation | Entrant |
-| Be loggable | Log |
-|  | InvitationHandler |
-|  | Organizer |
-|  | Administrator |
-
----
-
-### Profile
-* Does not exist at this time
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Store and manage personal details | DBConnector |
-| Allow updates and deletions of user data | Entrant |
-| Display registration and history info | Administrator |
-|  | Organizer |
-
----
-
-### Lottery
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Conduct event lotteries and select winners | Organizer |
-| Manage waiting list replacements | Entrant |
-| Notify winners and losers | Notifier |
-| Explain how the lottery works | Waitlist |
-|  | Event |
----
-
-### Waitlist
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Manage entrants waiting for event openings | Entrant |
-| Track number of entrants in list | Event |
-| Track entrants geolocation | Lottery |
-| Verify entrant geolocation requirement | Geolocation |
-| Cap number of entrants that may join waiting list | Organizer |
+| Check whether location permissions are granted | Location  |
+| Fetch user's current GPS location asynchronously | |
+| Return constructed `Location` objects from coordinates | |
+| Compute distance between two locations |  |
+| Provide asynchronous results when fetching location | |
+| Handle permission and service-related failures |  |
 
 ---
 
@@ -168,15 +54,148 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Record and manage system activities | Administrator |
-| Record event enrollment activities | Notifier |
-|  | LogEntry |
-|  | Organizer |
-|  | Event |
-|  | Invitation |
-|  | InvitiationHandler | 
-|  | Notification|
-|  | LogReport |
+| Configure logging mode | FirebaseFirestore |
+| Log generic actionse| LogEntry |
+| Log entrant events (joined, left, updated) | LogType |
+| Log event lifecycle events (created, updated, deleted) | DBWriteCallback |
+| Log lottery execution and outcomes | LogListCallback |
+| Log invitations (sent, accepted, declined) | NotificationManager   |
+| Log notifications and waitlist modifications | EntrantController |
+| Log generic system and error messages | EventController |
+| Retrieve logs by type or by event | |
+| Delete individual logs and clear all logs | |
+
+---
+
+## NotificationDialog
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display UI dialog for composing notifications | |
+| Capture user input (title + message) with validation | |
+| Provide callbacks for Send and Cancel actions | |
+| Display success and failure toast messages | |
+| Inflate custom XML layout for dialog | |
+| Create and manage an AlertDialog instance | |
+
+
+---
+
+## NotificationManager
+
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Create and send individual notifications | Notification |
+| Create and send bulk notifications | Invitation / NotificationService |
+| Create and send invitations for events | Logger |
+| Manage Firestore read/write/update/delete | FirebaseFirestore |
+| Maintain singleton instance | EventController |
+| Handle testing mode | EntrantController |
+| Log all notification-related actions | AsyncBatchExecutor |
+| Accept or decline invitations | DBWriteCallback |
+| Fetch notifications or invitations by ID, sender, recipient, or event | NotificationCallback |
+| Write, update, and clear notifications | NotificationListCallback |
+| bulk sends and invitation flows | WriteBatch |
+
+---
+
+## NotificationService
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Send notifications to all entrants on an event’s waitlist | Event |
+| Send notifications to all entrants registered in an event | Entrant |
+| Send notifications to a manually selected list of entrants | NotificationManager |
+| Validate event and entrant lists before sending | DBWriteCallback |
+
+---
+
+##QRCodeManager
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Generate QR codes for events | QREncoder |
+| Decode QR code strings into event IDs | DebugLogger |
+| Save QR code images to device storage  | DBWriteCallback |
+| Sanitization and QR code metadata | |
+| Unified QR string formatting for events | |
+
+---
+
+## AsyncBatchExecutor
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Execute a list of asynchronous operations in parallel | DBWriteCallback |
+| Track success/failure of each operation | EntrantController  |
+| Combine outcomes into a single final callback | EventController  |
+| Handle batch completion | NotificationManager  |
+
+---
+
+## Entrant
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store and manage personal profile data | Profile |
+| Maintain entrant unique ID and device ID | EntrantController |
+| Support hierarchical relationships |  |
+| Add or remove sub-entrants |  |
+| Track organized events (future use) |  |
+| Represent admin status |  |
+
+---
+
+### Event
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store and manage event metadata (name, description, times, capacities) | EventInfo |
+| Maintain event ID | Waitlist |
+| Manage list of entrants registered for the event | Entrant |
+| Add or remove entrants from the event | Location |
+| Track entrant IDs for Firestore serialization | EventList |
+| Manage waitlist and enforce waitlist capacity | NotificationService |
+| Add or remove entrants from waitlist | |
+| Track entrant join locations for optional geolocation features |  |
+
+---
+
+## EventInfo
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store and manage event data (name, description, guidelines) | Location |
+| Store and manage event address | EventController |
+| Store and manage event date and registration window | Event |
+| Manage participant capacity (max entrants, current entrants) |  |
+| Manage waitlist capacity |  |
+| Track organizer ID |  |
+| Track entrant distance and geolocation settings |  |
+ 
+
+---
+
+### InstanceUtil
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Provide access to device-specific identifiers | |
+| Retrieve Android device ID | |
+| device-ID–based user identification |  |
+
+
+### Invitation
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represent a single invitation | Notification |
+| Store event ID  | NotificationManager |
+| Track acceptance |  |
+| Track declination |  |
+| Store who the invitation is for | |
+
 
 ---
 
@@ -184,104 +203,77 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store details of individual logged events | Logger |
-|  | LogReport |
-
+| Represent a single log entry | Logger |
+| Store log message | |
+| Store log ID |  |
+| Store timestamp |  |
+| Store event ID (optional) |  |
+| Store entrant ID (optional) |  |
+| Store extra data map |  |
 
 ---
 
-### LogReport
-* Does not exist at this time
+
+### Notification
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Provide access to a filterable list of log entries | Administrator |
-|  | Logger |
-|  | LogEntry |
-
+| Represent a general notification | NotificationManager |
+| Store title/body text | Invitation |
+| Store notification ID |  |
+| Store sender/recipient IDs |  |
+| Track read/unread state |  |
+| Store event ID (optional) |  |
 
 ---
 
-### QRCodeScanner
-* Does not exist at this time
+### Profile
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Read QR codes and relate to an event | Event |
-|  | QRCodeMaker |
-|  | Camera |
+| Store basic entrant info (name, email, phone) | Entrant |
+| Store notification preference | EntrantController |
+| Store entrant ID |  |
 
 ---
 
-### QRCodeMaker
+### Waitlist
+
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Turn event info into a QR code | Event |
-|  | QRCodeScanner |
+| Store entrants in waitlist order | Entrant |
+| Track entrant IDs | Event |
+| Enforce max capacity | EventController |
+| Add/remove entrants | Location |
+| Track current size |  |
+| Store join locations | |
+| Look up entrants by ID |  |
 
 ---
 
-### GeoLocation
-* Does not exist at this time
+
+### QREncoder
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Obtain the entrant's location | Entrant |
-| Provide location info to organizers | Organizer |
-|  | Waitlist |
+| Encode a string into a QR bitmap | |
+| Handle QR encoding errors |  |
 
 ---
 
-### Media
-* Does not exist at this time
+### SearchSettings
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Stores a media item such as an image | Organizer |
-|  | Administrator |
+| Store search name and address | Location |
+| Track search location | |
+| Track availability window |  |
+| Track selected entrant ID |  |
+| Track enrollment toggle |  |
 
 ---
 
 
-### Invitation
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Store details of individual invitation | Logger |
-| Record what event invitation is for | Event |
-| Record who invitation is for | Entrant |
-| Record who invitation is from | DBConnector |
-| Record if invitation has been accepted |  |
-
-
----
-
-### InvitationLogEntry
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Store details of individual logged invitations| Logger |
-|  | LogReport |
-
----
-
-### NotificationLogEntry
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Store details of individual logged notification| Logger |
-|  | LogReport |
-
----
-
-### NotificationService
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Service class for interacting with notification manager | NotificationManager |
-|  | Event |
-
----
 
 
