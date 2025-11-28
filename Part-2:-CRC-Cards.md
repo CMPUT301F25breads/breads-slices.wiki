@@ -111,7 +111,7 @@
 
 ---
 
-##QRCodeManager
+## QRCodeManager
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -147,7 +147,7 @@
 
 ---
 
-### Event
+## Event
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -177,7 +177,7 @@
 
 ---
 
-### InstanceUtil
+## InstanceUtil
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -186,7 +186,7 @@
 | device-ID–based user identification |  |
 
 
-### Invitation
+## Invitation
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -199,7 +199,7 @@
 
 ---
 
-### LogEntry
+## LogEntry
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -214,7 +214,7 @@
 ---
 
 
-### Notification
+## Notification
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -227,7 +227,7 @@
 
 ---
 
-### Profile
+## Profile
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -237,7 +237,7 @@
 
 ---
 
-### Waitlist
+## Waitlist
 
 
 | Responsibilities | Collaborators |
@@ -253,7 +253,7 @@
 ---
 
 
-### QREncoder
+## QREncoder
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -262,7 +262,7 @@
 
 ---
 
-### SearchSettings
+## SearchSettings
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
