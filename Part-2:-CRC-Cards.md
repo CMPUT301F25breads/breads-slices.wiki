@@ -1,5 +1,5 @@
 # Object-Oriented Analysis (CRC Cards)
-* Updated Nov 6 2025
+* Updated Nov 27, 2025
 
 ## EntrantController
 
@@ -50,7 +50,7 @@
 
 ---
 
-### Logger
+## Logger
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
