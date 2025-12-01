@@ -120,19 +120,14 @@ Saahil stuff done
 
 ### What went well?
 
+Made significant progress on overall functionality
+
 ### What could be improved?
 
-## Sprint Review
+Design of models and controllers needs to be re-worked
+
 
 ---
-
-### Work completed
-
-
-### Work not completed
-
-
-### Current system state
 
 
 # Sprint 5: Nov 19 - Nov 26
@@ -144,6 +139,7 @@ Saahil stuff done
 * US 01.01.04 - Filter events as entrant based on interests and availability
 * US 01.02.03 - As an entrant, I want to have a history of events I have registered for, whether I was selected or not.
 * US 01.02.04 - As an entrant, I want to delete my profile if I no longer wish to use the app.
+Complete all remaining user stories
 
 
 CRC and UML don't have any view class
@@ -154,19 +150,13 @@ Complete UI tests
 
 ### What went well?
 
-### What could be improved?
-
-## Sprint Review
+Most of the user stories got done, some difficulty coordinating tasks
 
 ---
 
-### Work completed
 
 
-### Work not completed
 
-
-### Current system state
 
 
 
