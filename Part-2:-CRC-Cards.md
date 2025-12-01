@@ -284,7 +284,7 @@
 | | Event info |
 | | Logger |
 ---
-## NorificationManager
+## NotificationManager
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -294,6 +294,13 @@
 | Store and update norifications in Firestore| FirebaseFirestore|
 | | Logger |
 ---
+## Image
 
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Represent an image that is uploaded | ImageController |
+| Store in firebase | EventInfo |
+
+---
 
 
