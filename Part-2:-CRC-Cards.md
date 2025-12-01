@@ -284,7 +284,16 @@
 | | Event info |
 | | Logger |
 ---
+## NorificationManager
 
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Send notifications to entrants | Notification |
+| Send invitations to lottery winner | Invitation|
+| Send event updates | EventController |
+| Store and update norifications in Firestore| FirebaseFirestore|
+| | Logger |
+---
 
 
 
