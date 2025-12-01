@@ -273,6 +273,17 @@
 | Track enrollment toggle |  |
 
 ---
+## ImageController
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Upload event images | Location |
+| Delete event images | FireBase Storege|
+| Fetch image URL or full image lists | EventController |
+| Clear all images | Image |
+| | Event info |
+| | Logger |
+---
 
 
 
