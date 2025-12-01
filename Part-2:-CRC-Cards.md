@@ -278,7 +278,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Upload event images | Location |
-| Delete event images | FireBase Storege|
+| Delete event images | FireBase Firestore|
 | Fetch image URL or full image lists | EventController |
 | Clear all images | Image |
 | | Event info |
@@ -301,5 +301,13 @@
 | Update list whenever there is profile deletion | DBWriteCallback |
 
 ---
+## ProfileController
 
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Retrieve all profiles from database | FireBase Firestore |
+| Retrieve a single profile by ID | Profile|
+| Determine whether profile is organizer or not |  |
+| Deletes profiles from database by ID |  |
+---
 
