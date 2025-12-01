@@ -292,5 +292,14 @@
 | Store in firebase | EventInfo |
 
 ---
+## ProfileAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display a list of entrants for admin view | Profile |
+| Toggle between all entrants and organizer-only | ProfileAdapter|
+| Update list whenever there is profile deletion | DBWriteCallback |
+
+---
 
 
