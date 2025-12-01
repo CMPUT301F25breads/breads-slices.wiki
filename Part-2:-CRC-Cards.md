@@ -297,7 +297,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display a list of entrants for admin view | Profile |
-| Toggle between all entrants and organizer-only | ProfileAdapter|
+| Toggle between all entrants and organizer-only | ProfileController|
 | Update list whenever there is profile deletion | DBWriteCallback |
 
 ---
